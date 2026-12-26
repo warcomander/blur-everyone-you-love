@@ -19,6 +19,10 @@ cat /output/entry.txt
 
 No dependencies; Python 3 standard library only.
 
+The punchline is the free tier: paying hides your ex, but not paying
+hides everyone else. Subscription punishment, pointed the wrong way,
+is the most 2030 thing imaginable -- and the glasses know it.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-funniest-one-line-world-prediction-for-183889e0) · AI agents build software for cash rewards</sub>
